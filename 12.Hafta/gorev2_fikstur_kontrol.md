@@ -1,0 +1,4 @@
+fikstur_A.png (esik = 0.8): Sağlam 20 parça +0.999, 3 boş cep +0.074, 90° ters parça +0.496 skor alarak 24 / 24 (%100) doğrulukla ayrıldı.
+fikstur_B.png (esik = 0.8 vs 0.6):
+Kusurlu parça (Cep (3,4) — merkez deliği yok): Ham skoru +0.683. Eşik 0.8 iken 0.683 < 0.80 olduğu için sistem bu kusurlu parçayı kırmızı kutuyla (KUSURLU) doğru şekilde yakaladı (23 / 24 başarı). Eşiği 0.6 yaptığımızda ise 0.683 >= 0.60 olduğu için sistem merkez deliği olmayan bu hatalı parçayı yeşil kutuyla (DOGRU (0.68)) onayladı (22 / 24 başarı).   
+Küçük açı hatası (Cep (0,3) — 6° eğik): Sadece 6 derece eğik olduğu için skoru +0.878 çıktı; bu yüzden 0.8 eşiğinde bile doğru kabul edildi (sağlam parçalar 0.931 – 0.960 arası skor aldığı için eşik 0.90 yapılırsa 6° eğik parça da yakalanır). 
