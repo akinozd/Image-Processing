@@ -12,6 +12,16 @@ Bu çalışmada OpenCV'nin 6 farklı şablon eşleştirme yöntemi karşılaşt�
   * Normalize edilmemiş `TM_CCORR`, piksel değerlerini doğrudan çarpıp topladığı için görüntünün en parlak bölgelerinde yanıltıcı yüksek skorlar üreterek yanlış konum seçebilmektedir.
   * `TM_CCOEFF_NORMED` ve `TM_SQDIFF_NORMED` ise yerel ortalama ve enerji normalizasyonu yaptığı için en kararlı ve keskin tepe noktasını üretmiştir.
 
+    * **Terminal Çıktısı:**
+    ```text
+    TM_SQDIFF          -> Konum (sol-ust): (66, 396), Skor: 19141.0000
+    TM_SQDIFF_NORMED   -> Konum (sol-ust): (66, 396), Skor: 0.0002
+    TM_CCORR           -> Konum (sol-ust): (396, 176), Skor: 84191776.0000
+    TM_CCORR_NORMED    -> Konum (sol-ust): (66, 286), Skor: 0.9999
+    TM_CCOEFF          -> Konum (sol-ust): (176, 176), Skor: 9637302.0000
+    TM_CCOEFF_NORMED   -> Konum (sol-ust): (66, 396), Skor: 0.9991
+    ```
+
 ---
 
 ## Görev 2: Fikstür Kontrolü ve Eşik Analizi (`gorev2_fikstur_kontrol.py`)
@@ -69,7 +79,7 @@ Bu çalışmada OpenCV'nin 6 farklı şablon eşleştirme yöntemi karşılaşt�
 | **0.85** | 14 | 14 | 0 | 0 |
 | **0.90** | 10 | 10 | 4 | 0 |
 
-* **Eşik Yorumu:** `0.70` ve altında dairesel dış hatları benzeyen kare pul ve altıgen somunlar yanlışlıkla sayılmaya başlamakta; `0.90` seviyesinde ise $\pm 10^\circ$ dönme ve gürültü nedeniyle 4 hedef parça kaçmaktadır. **`0.75 – 0.85` aralığı** sıfır hata ile en ideal çalışma bandıdır.
+* **Eşik Yorumu:** `0.70` ve altında dairesel dış hatları benzeyen kare pul ve altıgen somunlar yanlışlıkla sayılmaya başlamakta; `0.90` seviyesinde ise  10 dönme ve gürültü nedeniyle 4 hedef parça kaçmaktadır. **`0.75 – 0.85` aralığı** sıfır hata ile en ideal çalışma bandıdır.
 
 ### 2. Fikstür Şablonunun (`sablon_parca.png`) Videoda Test Edilmesi
 

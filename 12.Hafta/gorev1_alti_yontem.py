@@ -45,3 +45,11 @@ for idx, (isim, metod) in enumerate(yontemler):
 plt.tight_layout()
 plt.savefig("gorev1_skor_haritalari.png", dpi=150)
 plt.show()
+
+
+    #TM_SQDIFF          -> Konum (sol-ust): (66, 396), Skor: 19141.0000
+    #TM_SQDIFF_NORMED   -> Konum (sol-ust): (66, 396), Skor: 0.0002
+    #TM_CCORR           -> Konum (sol-ust): (396, 176), Skor: 84191776.0000
+    #TM_CCORR_NORMED    -> Konum (sol-ust): (66, 286), Skor: 0.9999
+    #TM_CCOEFF          -> Konum (sol-ust): (176, 176), Skor: 9637302.0000
+    #TM_CCOEFF_NORMED   -> Konum (sol-ust): (66, 396), Skor: 0.9991
